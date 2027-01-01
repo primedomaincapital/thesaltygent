@@ -11,3 +11,6 @@ Pexels License, free to use.
 - watch.jpg: https://www.pexels.com/photo/a-person-in-gray-shorts-wearing-a-wristwatch-while-holding-a-sunglass-9693679/
 - green-vehicle.jpg: https://www.pexels.com/photo/a-man-in-red-shirt-beside-a-green-jeep-on-sand-6737850/
 - man-lab.jpg: https://www.pexels.com/photo/man-and-dog-enjoying-ericeira-beach-sunset-36467736/
+- dad-shoulders.jpg — Pexels photo 18452845 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
+- family-five.jpg — Pexels photo 189187 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
+- orange-vehicle.jpg — Pexels photo 11377378 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
